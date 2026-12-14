@@ -1,0 +1,43 @@
+# Environment & local secrets (never commit!)
+.env
+.env.*
+!.env.example
+backend/.dev_secret
+*.dev_secret
+*.pem
+*.key
+*.crt
+secrets.*
+
+# Python environments & caches
+.venv/
+venv/
+env/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local SQLite database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Node dependencies & frontend/build caches
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
